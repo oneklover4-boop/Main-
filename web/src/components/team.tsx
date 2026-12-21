@@ -21,7 +21,7 @@ const team: TeamMember[] = [
     name: "Avi Leaf",
     title: "Founder and Director",
     bio: [
-      "Avi has more than 24 years experience working in global, regional and local roles in large, medium and small pharmaceutical companies.",
+      "Avi has more than 25 years experience working in global, regional and local roles in large, medium and small pharmaceutical companies.",
       "Avi has extensive experience launching, commercialising and building growth for product portfolios, optimising brand performance across the full product lifecycle from Phase 1 through launch to loss of exclusivity, with experience in many major therapy areas, oncology and rare disease.",
       "Avi has successfully built, led, developed, engaged and motivated teams whilst maintaining focus on a clear strategy and tactical delivery through a leadership style that is clear, values-driven and empowering.",
     ],
