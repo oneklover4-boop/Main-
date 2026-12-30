@@ -58,13 +58,11 @@ export default function ClientLogos() {
               </div>
             ))}
             <div className="clients-cell">
-              <div style={{ background: "#ffffff", borderRadius: 8, padding: "1.25rem 1.5rem" }}>
-                <img
-                  src={`images/clients/${ipsen.file}`}
-                  alt={ipsen.name}
-                  style={{ height: ipsen.height, width: "auto", display: "block" }}
-                />
-              </div>
+              <img
+                src={`images/clients/${ipsen.file}`}
+                alt={ipsen.name}
+                style={{ height: ipsen.height, width: "auto", display: "block" }}
+              />
             </div>
           </PopInView>
         </div>
